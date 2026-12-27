@@ -1,0 +1,3 @@
+# Run every day at 7:00 AM. To turn it on: crontab schedule.cron
+# (that replaces any existing crontab, so check "crontab -l" first)
+0 7 * * * cd /Users/pradipbasnet/bellhaven-assessment && .venv/bin/python run_daily.py >> data/daily.log 2>&1
